@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Form Fields</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="bg-light p-5">
+
+<div class="main-container container bg-white p-4 rounded shadow">
+    
+    <form id="formBuilder">
+        <h4 class="mb-4 d-flex justify-content-between align-items-center">Form Builder</h4>
+        <!-- 1. Dropdown Selection -->
+        <div class="row">
+            <div class="col-md-6">
+                <!-- dropdown, buttons, fieldConfigArea, submit button -->
+                <label for="formTypeSelect" class="form-label">Select Type</label>
+                    <div class="mb-3 d-flex gap-3 align-items-end">
+                        <select class="form-select" id="formTypeSelect" name="type">
+                            <option value="text" selected>Text</option>
+                            <option value="email">Email</option>
+                            <option value="password">Password</option>
+                            <option value="number">Number</option>
+                            <option value="button">Button</option>
+                            <option value="textarea">Text Area</option>
+                            <option value="checkbox">Check Box</option>
+                            <option value="radio">Radio</option>
+                            <option value="select">Select</option>
+                        </select>
+
+                        <button type="button" class="btn btn-outline-primary" id="next-btn">Next</button>
+
+                        <button type="button" class="btn btn-outline-secondary" id="show-btn">Show</button>
+                    </div>
+
+                    <div id="fieldConfigArea"></div>
+
+                    <button type="submit" class="btn btn-primary w-100 mt-2 d-none" id="submit-btn">Submit</button>
+            </div>
+
+            <div class="col-md-6">
+                <h5>JSON Output</h5>
+                <pre id="jsonOutput" class="bg-light p-3 border rounded"></pre>
+            </div>
+        </div>
+        
+    </form>
+</div>
+
+<script src="./js/jquery-4.0.0.min.js"></script>
+<script src="./js/script.js"></script>
+</body>
+</html>
+

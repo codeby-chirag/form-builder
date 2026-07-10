@@ -1,0 +1,17 @@
+.main-container {
+    max-width: 1000px;
+}
+
+.hide {
+    display: none;
+}
+
+.show {
+    display: block;
+}
+
+
+#jsonOutput {
+    min-height: 200px;
+    white-space: pre-wrap;
+}
